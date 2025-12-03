@@ -1,9 +1,5 @@
 # 🤖 AI Code Generator (Postman Collection to Code) ✨
 
-![GitHub language count](https://img.shields.io/github/languages/count/SambhavVernekar24/Api-Generator-Chatbot?style=for-the-badge)
-![GitHub top language](https://img.shields.io/github/languages/top/SambhavVernekar24/Api-Generator-Chatbot?style=for-the-badge)
-![GitHub repo size](https://img.shields.io/github/repo-size/SambhavVernekar24/Api-Generator-Chatbot?style=for-the-badge)
-![GitHub license](https://img.shields.io/github/license/SambhavVernekar24/Api-Generator-Chatbot?style=for-the-badge)
 
 > **Effortlessly convert your Postman Collection JSON into runnable API client code in any major programming language using the power of the Gemini API and LangChain.**
 
