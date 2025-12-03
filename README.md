@@ -1,9 +1,9 @@
 # 🤖 AI Code Generator (Postman Collection to Code) ✨
 
-![GitHub language count](https://img.shields.io/github/languages/count/Shivamkapri/api-generator-chatbot?style=for-the-badge)
-![GitHub top language](https://img.shields.io/github/languages/top/Shivamkapri/api-generator-chatbot?style=for-the-badge)
-![GitHub repo size](https://img.shields.io/github/repo-size/Shivamkapri/api-generator-chatbot?style=for-the-badge)
-![GitHub license](https://img.shields.io/github/license/Shivamkapri/api-generator-chatbot?style=for-the-badge)
+![GitHub language count](https://img.shields.io/github/languages/count/SambhavVernekar24/Api-Generator-Chatbot?style=for-the-badge)
+![GitHub top language](https://img.shields.io/github/languages/top/SambhavVernekar24/Api-Generator-Chatbot?style=for-the-badge)
+![GitHub repo size](https://img.shields.io/github/repo-size/SambhavVernekar24/Api-Generator-Chatbot?style=for-the-badge)
+![GitHub license](https://img.shields.io/github/license/SambhavVernekar24/Api-Generator-Chatbot?style=for-the-badge)
 
 > **Effortlessly convert your Postman Collection JSON into runnable API client code in any major programming language using the power of the Gemini API and LangChain.**
 
@@ -27,7 +27,7 @@ The **AI Code Generator** is a powerful utility designed to accelerate API integ
 
 ### 🛠️ Built With
 
-* **Generative AI:** [![Gemini API Badge](https://img.shields.io/badge/Google_Gemini_API-1A73E8?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/gemini-api)
+* **Generative AI:** [![Gemini API Badge](https://img.shields.io/badge/Google%20Gemini%20API-1A73E8?style=for-the-badge&logo=google&logoColor=white)](https://ai.google.dev/gemini-api)
 * **LLM Orchestration:** [![LangChain Badge](https://img.shields.io/badge/LangChain-111111?style=for-the-badge&logo=langchain&logoColor=white)](https://www.langchain.com/)
 * **[Web Framework used, e.g., Flask/Streamlit/React]**
 * **[Frontend Library, e.g., HTML/CSS/JS]**
@@ -38,13 +38,10 @@ The **AI Code Generator** is a powerful utility designed to accelerate API integ
 
 See the AI Code Generator in action! The video below shows the process of uploading a Postman Collection, selecting a language (Java is shown), and generating the complete API request code for various endpoints defined in the collection.
 
-<<<<<<< HEAD
 [![Watch the Demo Video on Google Drive](https://img.shields.io/badge/Google%20Drive-Watch%20Demo-3F51B5?style=for-the-badge&logo=googledrive&logoColor=white)](https://drive.google.com/drive/folders/1Z_YOvblpJ96Dz-lSsvhk1sJd9O5QYr5E?usp=sharing)
 
 ---
 
----
-
 ## 💻 Getting Started
 
 Follow these steps to set up and run the application locally.
@@ -55,31 +52,11 @@ Follow these steps to set up and run the application locally.
 * **[Python 3.x]**
 * **[pip]**
 
-=======
-[![Watch the Demo Video](https://img.shields.io/badge/Video%20Demo-Watch%20Now-red?style=for-the-badge&logo=youtube&logoColor=white)]([Link your video on YouTube for better visibility])
-
----
-
-## 💻 Getting Started
-
-Follow these steps to set up and run the application locally.
-
-### Prerequisites
-
-* **API Key:** A **Gemini API Key**.
-* **[Python 3.x]**
-* **[pip]**
-
->>>>>>> e37648a17a8916445c8321fdeb4a02fada59e3cb
 ### Installation
 
 1.  **Clone the repository:**
     ```bash
-<<<<<<< HEAD
     git clone [https://github.com/SambhavVernekar24/Api-Generator-Chatbot.git](https://github.com/SambhavVernekar24/Api-Generator-Chatbot.git)
-=======
-    git clone [https://github.com/Shivamkapri/api-generator-chatbot.git](https://github.com/Shivamkapri/api-generator-chatbot.git)
->>>>>>> e37648a17a8916445c8321fdeb4a02fada59e3cb
     ```
 2.  **Navigate to the project directory:**
     ```bash
@@ -129,8 +106,4 @@ Distributed under the **MIT License**. See `LICENSE.md` for more information.
 
 **Sambhav Vernekar** - [sambhavvernekar24@gmail.com](mailto:sambhavvernekar24@gmail.com)
 
-<<<<<<< HEAD
 Project Link: [https://github.com/SambhavVernekar24/Api-Generator-Chatbot](https://github.com/SambhavVernekar24/Api-Generator-Chatbot)
-=======
-Project Link: [https://github.com/Shivamkapri/api-generator-chatbot](https://github.com/Shivamkapri/api-generator-chatbot)
->>>>>>> e37648a17a8916445c8321fdeb4a02fada59e3cb
